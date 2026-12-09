@@ -29,8 +29,8 @@ the action itself.
 
 ## Site
 
-vibe + vibe-compiler (`spa: true`, one route) + stylecheat (vendored hybrid
-build, `<body stylecheat dark>`) + codie. `pages/index.html` boots vibe with
+vibe + vibe-compiler (`spa: true`, one route) + stylecheat (`@ape-egg/stylechea-t`,
+imported by `css/site.css`, `<body stylecheat dark>`) + codie. `pages/index.html` boots vibe with
 `harness` (the selected harness tab) and `demo` ([js/demo.js](js/demo.js), the
 sample PR the flow walks through). Sections are components: Hero, Flow (seven
 steps, each with an HTML/CSS mock as its visual), Why, Harnesses, Setup.

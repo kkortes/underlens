@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@ape-egg/codie": "^0.2.3",
+    "@ape-egg/stylechea-t": "^1.0.2",
     "@ape-egg/vibe": "^4.3.24"
   },
   "devDependencies": {

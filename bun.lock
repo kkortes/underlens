@@ -6,6 +6,7 @@
       "name": "underlens",
       "dependencies": {
         "@ape-egg/codie": "^0.2.3",
+        "@ape-egg/stylechea-t": "^1.0.2",
         "@ape-egg/vibe": "^4.3.24",
       },
       "devDependencies": {
@@ -17,6 +18,8 @@
   },
   "packages": {
     "@ape-egg/codie": ["@ape-egg/codie@0.2.3", "", {}, "sha512-TmU9blpLYrIHYAcUKx+sMtXrK5V7JdepHqRVNym77scXLa5fDMy/w2x9Q4UYd2fZnDjrNtNzj4+YZO8/g2Ikcw=="],
+
+    "@ape-egg/stylechea-t": ["@ape-egg/stylechea-t@1.0.2", "", {}, "sha512-QEIA3GXdAFidyb7XBxHvvdhr0/hPVZTxO8GhsBIPEVxJD2+0/s5D1T15rV6XH1d2QhI9Sretzr5UL+DJKEEfJg=="],
 
     "@ape-egg/vibe": ["@ape-egg/vibe@4.3.24", "", {}, "sha512-Gq7EQL3SwHxUiuHLBMURchNKiUyv1z8qVA/7RfwxWqn8QO8pviuQsi3+0tgkZEQq4LOytXGE2D/dY7BSCcumqQ=="],
 
